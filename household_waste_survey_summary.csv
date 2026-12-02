@@ -1,0 +1,35 @@
+﻿Section,Indicator,Response,Count,Total
+Waste disposal,Informal Waste Collectors - (Aboboyaa),No,209,363
+Waste disposal,Informal Waste Collectors - (Aboboyaa),Yes,154,363
+Waste disposal,Waste Collection Companies,No,228,363
+Waste disposal,Waste Collection Companies,Yes,135,363
+Waste disposal,Public waste bins,No,289,363
+Waste disposal,Public waste bins,Yes,74,363
+Waste disposal,Dumping at an open site,No,343,363
+Waste disposal,Dumping at an open site,Yes,20,363
+Waste disposal,Burning waste,No,266,363
+Waste disposal,Burning waste,Yes,97,363
+Waste disposal,Burying waste,No,353,363
+Waste disposal,Burying waste,Yes,10,363
+Waste disposal,Other disposal methods (free text),Using food waste as manure for backyard garden,1,2
+Waste disposal,Other disposal methods (free text),Decompose all decomposable in a digester,1,2
+Waste disposal,Collection frequency,Weekly,181,363
+Waste disposal,Collection frequency,Daily,53,363
+Waste disposal,Collection frequency,Twice a month,50,363
+Waste disposal,Collection frequency,Monthly,44,363
+Waste disposal,Collection frequency,Rarely,35,363
+Awareness,Circular economy,"Yes, I understand it well",213,352
+Awareness,Circular economy,"Yes, but I don’t fully understand it",93,352
+Awareness,Circular economy,"No, I have never heard of it",46,352
+Awareness,Waste-to-energy,No,199,352
+Awareness,Waste-to-energy,Yes,153,352
+Awareness,Resource recovery,Yes,351,352
+Awareness,Resource recovery,Not sure,1,352
+Willingness and participation,Willingness to use a recycling system,No,240,352
+Willingness and participation,Willingness to use a recycling system,Not sure,80,352
+Willingness and participation,Willingness to use a recycling system,Yes,32,352
+Willingness and participation,Willingness to separate waste at source,Yes,349,352
+Willingness and participation,Willingness to separate waste at source,No,3,352
+Willingness and participation,Current waste-sorting behaviour,Sometimes,160,363
+Willingness and participation,Current waste-sorting behaviour,"No, never",148,363
+Willingness and participation,Current waste-sorting behaviour,"Yes, always",55,363
